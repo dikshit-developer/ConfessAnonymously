@@ -1,0 +1,65 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #fafafa;
+  padding-top: 80px;
+}
+
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #f4fbf7, #ffffff);
+}
+
+.cta-box {
+  background: #f2f7f4;
+  padding: 60px;
+  border-radius: 20px;
+}
+
+
+.icon-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.cta-box {
+  background: #f3f8f5;
+  padding: 60px;
+  border-radius: 20px;
+}
+
+.confess-box {
+  max-width: 550px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+}
+/* Navbar fixes */
+body {
+  padding-top: 25px;
+  background: #fafafa;
+}
+
+.logo-circle {
+  width: 36px;
+  height: 36px;
+  background: #e8f5ee;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Feed cards animation */
+#posts .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#posts .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
